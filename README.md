@@ -99,3 +99,11 @@ public class MovieController {
         }).orElse(ResponseEntity.notFound().build());
     }
 }
+
+## Output:
+
+<img width="870" height="407" alt="image" src="https://github.com/user-attachments/assets/672257dc-c1e1-421e-9bda-18d6bb15b7d2" />
+
+
+## Result:
+Thus the development of a Spring Boot application to store and retrieve data from a Movies database is completed successfully.
